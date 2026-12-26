@@ -1,0 +1,19 @@
+# 忽略大体积扫描版参考书 PDF
+*.pdf
+
+# 编译产物与临时文件
+*.exe
+*.out
+*.o
+*.obj
+*.tmp
+tempCodeRunnerFile.*
+examples/**/*.txt
+practice/**/*.txt
+!README.md
+
+# 系统与编辑器文件
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

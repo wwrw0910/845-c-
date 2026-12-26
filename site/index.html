@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>C语言复试知识库 & 例题代码预览</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-badge">C11</span>
+        <div>
+          <h1>C语言复试知识库与例题预览</h1>
+          <p class="subtitle">《程序设计与计算思维（基于C语言）》 × 《计算机程序设计学习实践（基础版）》</p>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <div class="search-wrap">
+          <input id="searchInput" type="search" placeholder="搜索知识点、例题、代码或测试题... (Ctrl+K)" autocomplete="off" />
+          <kbd>Ctrl+K</kbd>
+        </div>
+        <div class="progress-pill" id="progressPill" title="本地记录已掌握的知识点与例题">
+          已掌握 <strong id="masteredCount">0</strong> / <span id="totalCount">0</span>
+        </div>
+        <button id="themeToggle" class="icon-btn" title="切换深浅主题" aria-label="切换主题">🌓</button>
+      </div>
+    </div>
+
+    <nav class="nav-tabs" aria-label="主导航">
+      <button class="tab-btn active" data-tab="knowledge">📚 知识点精讲</button>
+      <button class="tab-btn" data-tab="examples">💻 例题与源码库</button>
+      <button class="tab-btn" data-tab="tests">📝 综合测试自测 (4套)</button>
+      <button class="tab-btn" data-tab="checklist">🎯 双书对照与复试冲刺</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- 顶部统计概览 -->
+    <section class="hero-grid" id="heroStats"></section>
+
+    <!-- Tab 1: 知识点精讲 -->
+    <section id="tab-knowledge" class="tab-panel active">
+      <div class="filter-bar" id="knowledgeFilters"></div>
+      <div class="knowledge-list" id="knowledgeList"></div>
+    </section>
+
+    <!-- Tab 2: 例题与源码库 -->
+    <section id="tab-examples" class="tab-panel">
+      <div class="filter-bar" id="exampleFilters"></div>
+      <div class="examples-layout">
+        <aside class="example-sidebar" id="exampleSidebar"></aside>
+        <div class="example-detail" id="exampleDetail"></div>
+      </div>
+    </section>
+
+    <!-- Tab 3: 综合测试自测 -->
+    <section id="tab-tests" class="tab-panel">
+      <div class="filter-bar" id="testFilters"></div>
+      <div class="tests-list" id="testsList"></div>
+    </section>
+
+    <!-- Tab 4: 双书对照与复试冲刺 -->
+    <section id="tab-checklist" class="tab-panel">
+      <div id="checklistView"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>所有 C11 示例代码均经 <code>gcc -std=c11 -Wall -Wextra -Werror</code> 编译与运行验证，通过 GitHub Actions 自动测试并部署至 GitHub Pages。</p>
+  </footer>
+
+  <script src="./data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
